@@ -152,7 +152,7 @@ metadata means the type of data describing context, content and structure of dat
 
 **TF Authority** or **Authority** means the authority established under section 58 of the Digital Identity Services Trust Framework Act 2023.
 
-**TF Board** or **Board** means the board established under section 43 of the Digital Identity Services Trust Framework 2023.
+**TF Board** or **Board** means the board established under section 43 of the Digital Identity Services Trust Framework Act 2023.
 
 **TF provider** or **Trust Framework provider** has the same meaning as in section 5 of the Digital Identity Services Trust Framework Act 2023.
 
